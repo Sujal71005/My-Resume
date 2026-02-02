@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Sujal Bondkar | Resume</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Segoe UI", sans-serif;
+        background-color: #e5e7eb;
+        margin: 0;
+      }
+
+      /* SIDEBAR - Desktop */
+      .sidebar {
+        background-color: #020617;
+        color: white;
+        min-height: 100vh;
+        position: fixed;
+        width: 260px;
+        padding: 30px 20px;
+        z-index: 1000;
+        overflow-y: auto;
+      }
+
+      .sidebar img {
+        width: 140px;
+        height: 140px;
+        border-radius: 50%;
+        border: 4px solid #38bdf8;
+        display: block;
+        margin: 0 auto 15px;
+      }
+
+      .sidebar h3 {
+        text-align: center;
+        font-size: 1.25rem;
+        margin-bottom: 5px;
+      }
+
+      .sidebar p {
+        text-align: center;
+        font-size: 14px;
+        color: #cbd5f5;
+      }
+
+      .sidebar a {
+        color: #e0f2fe;
+        text-decoration: none;
+        display: block;
+        padding: 10px;
+        border-radius: 6px;
+        margin-bottom: 8px;
+        transition: 0.3s;
+      }
+
+      .sidebar a:hover {
+        background-color: #1e293b;
+      }
+
+      /* MAIN CONTENT - Desktop */
+      .content {
+        margin-left: 260px;
+        padding: 40px;
+      }
+
+      section {
+        padding: 40px 0;
+      }
+
+      .section-title {
+        font-size: 2rem;
+        font-weight: bold;
+        margin-bottom: 30px;
+        color: #020617;
+      }
+
+      /* CARDS */
+      .dark-card {
+        background-color: #0f172a;
+        color: white;
+        border-radius: 10px;
+        padding: 25px;
+        height: 100%;
+      }
+
+      .dark-card h4 {
+        color: #38bdf8;
+        font-size: 1.1rem;
+      }
+
+      .project-card {
+        border-radius: 10px;
+        transition: transform 0.3s;
+        height: 100%;
+      }
+
+      .project-card:hover {
+        transform: translateY(-5px);
+      }
+
+      footer {
+        background-color: #020617;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 50px;
+      }
+
+      /* RESPONSIVE DESIGN (Mobile & Tablets) */
+      @media (max-width: 991px) {
+        .sidebar {
+          position: relative;
+          width: 100%;
+          min-height: auto;
+          padding: 20px;
+        }
+
+        .sidebar img {
+          width: 100px;
+          height: 100px;
+        }
+
+        .sidebar a {
+          display: inline-block;
+          margin: 5px;
+          font-size: 13px;
+        }
+
+        .content {
+          margin-left: 0;
+          padding: 20px;
+        }
+
+        .section-title {
+          font-size: 1.5rem;
+          text-align: center;
+        }
+
+        /* Stack all columns vertically on mobile */
+        .col-md-6, .col-md-4 {
+          width: 100%;
+          margin-bottom: 20px;
+        }
+      }
+
+      /* Small adjustments for very small screens */
+      @media (max-width: 480px) {
+        .sidebar a {
+          padding: 8px;
+          width: 45%; /* Grid style links on mobile */
+          text-align: center;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="sidebar">
+      <img src="https://via.placeholder.com/140" alt="Profile" />
+      <h3>Sujal Ravindra Bondkar</h3>
+      <p>CSE (AI & ML) Student</p>
+
+      <hr class="text-secondary d-none d-lg-block" />
+
+      <div class="text-center text-lg-start">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div class="content">
+      <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="card shadow p-4 h-100">
+              <h4>Personal Info</h4>
+              <p><b>Name:</b> Sujal Ravindra Bondkar</p>
+              <p><b>Age:</b> 21</p>
+              <p><b>Location:</b> Maharashtra, India</p>
+              <p><b>Languages:</b> English, Hindi, Marathi</p>
+              <p><b>Hobbies:</b> Coding</p>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="dark-card" style="background-color: #6c757d !important;">
+              <h4 class="text-dark">Profile Summary</h4>
+              <p style="font-size: 14px; line-height: 1.6;">
+                I am a Computer Science Engineering (AIML) student with a strong
+                interest in building practical and efficient software solutions.
+                I have a solid understanding of Data Structures and Algorithms,
+                Database Management Systems, Probability, and Data Science
+                fundamentals, and I enjoy applying these concepts through
+                hands-on coding and problem-solving. I have experience working
+                with C++, Python, NumPy, and basic Linux environments, along
+                with foundational skills in web development using HTML, CSS, and
+                Bootstrap. I focus on writing clean, optimized code and
+                continuously improving my technical skills through practice,
+                projects, and experimentation. I am a self-motivated learner
+                with good time-management and adaptability, capable of balancing
+                academics with independent learning. I am eager to gain
+                real-world exposure through internships and projects, and I aim
+                to grow into a skilled software professional with a strong
+                technical foundation and applied AI/ML knowledge.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills">
+        <h2 class="section-title">Skills</h2>
+        <div class="card shadow p-4 mb-4">
+          <h4 class="mb-4">Skill Level</h4>
+
+          <div class="mb-3">
+            <p class="mb-1">HTML</p>
+            <div class="progress" style="height: 1.5rem; border-radius: 1rem;">
+              <div class="progress-bar bg-success" style="width: 95%">95%</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <p class="mb-1">CSS</p>
+            <div class="progress" style="height: 1.5rem; border-radius: 1rem;">
+              <div class="progress-bar bg-info" style="width: 85%">85%</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <p class="mb-1">Bootstrap</p>
+            <div class="progress" style="height: 1.5rem; border-radius: 1rem;">
+              <div class="progress-bar bg-warning text-dark" style="width: 80%">80%</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <p class="mb-1">JavaScript</p>
+            <div class="progress" style="height: 1.5rem; border-radius: 1rem;">
+              <div class="progress-bar bg-primary" style="width: 70%">70%</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <p class="mb-1">Python</p>
+            <div class="progress" style="height: 1.5rem; border-radius: 1rem;">
+              <div class="progress-bar bg-secondary" style="width: 60%">60%</div>
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <p class="mb-1">C++</p>
+            <div class="progress" style="height: 1.5rem; border-radius: 1rem;">
+              <div class="progress-bar bg-dark" style="width: 70%">70%</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="education">
+        <h2 class="section-title">Education</h2>
+        <div class="row g-3">
+            <div class="col-12">
+                <div class="dark-card mb-3">
+                  <h4>Bachelor of Engineering (B.E.) in CSE (AI & ML)</h4>
+                  <p>Mumbai University | 2024 – 2028</p>
+                </div>
+            </div>
+            <div class="col-12">
+                <div class="dark-card">
+                  <h4>HSC – Maharashtra Board</h4>
+                  <p>2022</p>
+                </div>
+            </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card project-card shadow p-3">
+              <h5>Amazon Clone</h5>
+              <p>HTML, CSS</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card project-card shadow p-3">
+              <h5>Portfolio Website</h5>
+              <p>Responsive Resume Website</p>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card project-card shadow p-3">
+              <h5>TIC TAC TOE Game</h5>
+              <p>HTML, CSS, JavaScript</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <div class="row g-4">
+          <div class="col-md-6">
+            <div class="dark-card">
+              <h4>Contact Details</h4>
+              Email :
+              <a href="#" style="color: white; text-decoration: none;">sujalbondkar71005@gmail.com</a><br><br>
+              GitHub:
+              <a href="https://github.com/Sujal-071005" style="color: white; text-decoration: none;" target="_blank">github.com/Sujal-071005</a><br><br>
+              <p>Phone Number : +91 89997 57059</p>
+              <p>Location: Maharashtra, India</p>
+              LinkedIn :
+              <a href="https://www.linkedin.com/in/sujal-bondkar-22ab5a369/" style="color: white; text-decoration: none;" target="_blank">linkedin.com/in/sujal-bondkar</a>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="card shadow p-4">
+              <h4>Send a Message</h4>
+              <form>
+                <div class="mb-3">
+                  <label class="form-label">Name</label>
+                  <input type="text" class="form-control" placeholder="Enter your name" />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Email</label>
+                  <input type="email" class="form-control" placeholder="Enter your email" />
+                </div>
+                <div class="mb-3">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-control" rows="3" placeholder="Write your message"></textarea>
+                </div>
+                <button class="btn btn-dark w-100">Send</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer>© 2026 Sujal Bondkar | Resume Website</footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
